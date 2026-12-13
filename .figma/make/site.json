@@ -1,0 +1,10 @@
+{
+  "description": "Record authenticated web apps locally, then export reconstructed code, API maps, and Supabase blueprints to help developers and AI agents rebuild them faster.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

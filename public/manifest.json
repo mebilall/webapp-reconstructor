@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "WebApp Reconstructor",
+  "short_name": "Reconstructor",
+  "version": "1.0.0",
+  "description": "100% local post-login web app recorder, AST bundle unpacker, stack-trace API mapper, and AI-ready Supabase blueprint exporter.",
+  "permissions": [
+    "sidePanel",
+    "scripting",
+    "storage",
+    "downloads",
+    "activeTab",
+    "tabs",
+    "debugger",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open WebApp Reconstructor Side Panel",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}
